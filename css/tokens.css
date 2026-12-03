@@ -1,0 +1,84 @@
+/* ==========================================================================
+   NEMO Hotel Resort & SPA (Odesa) — Design System Tokens
+   Matched to https://odessa.nemohotels.com/ (theme: nemohotels-new)
+   ========================================================================== */
+
+:root {
+  /* Brand Blues */
+  --color-brand-blue-10: #ebf3fc;
+  --color-brand-blue-20: #cfe4fa;
+  --color-brand-blue-50: #b4d6fa;
+  --color-brand-blue-200: #479ef5;
+  --color-brand-blue-600: #0e4775;
+  --color-brand-blue-600-50: rgba(14, 71, 117, 0.5);
+  --color-brand-blue-700: #0c3b5e;
+  --color-brand-blue-800: #0a2e4a;
+  --color-brand-blue-800-50: rgba(10, 46, 74, 0.5);
+  --color-brand-blue-900: #061724;
+
+  /* System & Neutral Grays */
+  --color-system-white: #ffffff;
+  --color-gray-20: #f4f5f6;
+  --color-gray-50: #dde1e4;
+  --color-gray-400: #cdcfd0;
+  --color-gray-500: #6a6e71;
+  --color-gray-600: #383e42;
+  --color-gray-700: #505355;
+  --color-gray-800: #353739;
+  --color-gray-900: #1c1f21;
+
+  /* Semantic Surface & Text Aliases */
+  --background-primary: var(--color-system-white);
+  --background-secondary: var(--color-brand-blue-800);
+  --background-tertiary: var(--color-brand-blue-600-50);
+  --background-inverse: var(--color-brand-blue-700);
+  --background-week: var(--color-brand-blue-10);
+  --background-range: var(--color-brand-blue-20);
+  --background-brand: var(--color-brand-blue-50);
+
+  --text-primary: var(--color-brand-blue-900);
+  --text-secondary: var(--color-brand-blue-50);
+  --text-highlighted: var(--color-brand-blue-200);
+  --text-subtle: var(--color-brand-blue-700);
+  --text-inverse: var(--color-system-white);
+  --text-muted: var(--color-gray-700);
+
+  --border-primary: var(--color-brand-blue-50);
+  --border-secondary: var(--color-brand-blue-700);
+  --border-subtle: rgba(180, 214, 250, 0.25);
+
+  /* Gradients & Shadows */
+  --gradient-dark: linear-gradient(180deg, #0c3b5e 0%, #0a2e4a 100%);
+  --scrim-photo-dark: linear-gradient(180deg, rgba(10, 21, 39, 0.14) 0%, rgba(10, 21, 39, 0.56) 55%, rgba(10, 21, 39, 0.88) 100%);
+  --shadow-blue-soft: 0 4px 16px rgba(166, 204, 235, 0.18);
+  --shadow-blue-card: -4px 4px 20px rgba(12, 59, 94, 0.14);
+  --shadow-navy-deep: 0 18px 48px rgba(6, 23, 36, 0.28);
+
+  /* Delicate Festive Champagne Accent (used sparingly on holiday dates & NYE tariff) */
+  --color-festive-gold: #e8c97e;
+  --color-festive-gold-soft: rgba(232, 201, 126, 0.16);
+  --color-festive-gold-border: rgba(232, 201, 126, 0.52);
+
+  /* Typography */
+  --font-display: "Unbounded", system-ui, -apple-system, sans-serif;
+  --font-body: "Wix Madefor Display", system-ui, -apple-system, sans-serif;
+
+  /* Fluid Type Scale */
+  --fs-body: clamp(16px, 15.5146px + 0.1294vw, 18px);
+  --fs-h1: clamp(32px, 22px + 3.1vw, 76px);
+  --fs-h2-eyebrow: clamp(13px, 12.5px + 0.16vw, 16px);
+  --fs-h3-section: clamp(26px, 20px + 1.85vw, 54px);
+  --fs-h4: clamp(20px, 18px + 0.55vw, 28px);
+  --fs-h5: clamp(18px, 17px + 0.35vw, 22px);
+  --fs-breadcrumbs: clamp(12px, 11.0291px + 0.2589vw, 15px);
+
+  /* Layout & Rhythm */
+  --container-width: 1800px;
+  --container-md-width: 1240px;
+  --container-spacing-inline: clamp(16px, 3.125vw, 60px);
+  --header-height: clamp(72px, 5.9375vw, 104px);
+  --section-py: clamp(56px, 5.5vw, 108px);
+  --radius-pill: 100vw;
+  --radius-card: 0px;
+  --transition-base: 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}

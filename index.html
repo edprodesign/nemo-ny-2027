@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Новий рік 2027 в Одесі з дельфінами | NEMO Hotel Resort &amp; SPA</title>
+  <meta name="description" content="Зимові канікули 5* на березі моря у NEMO Hotel Resort &amp; SPA Одеса з 25 грудня 2026 по 10 січня 2027. Теплі басейни +33°C/+38°C, SPA, новорічний банкет, шоу дельфінів, Kids Club і Зимовий табір." />
+  <meta property="og:title" content="Новий рік 2027 в Одесі з дельфінами — NEMO Hotel Resort &amp; SPA" />
+  <meta property="og:description" content="Теплі враження на весь рік: з 25 грудня 2026 по 10 січня 2027. Номери від 14 900 грн за добу." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/hero-winter-desktop.webp" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500&family=Wix+Madefor+Display:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/ny-2027.css" />
+</head>
+<body>
+  <!-- SVG Sprite Icons (replicated inline for standalone portability) -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sr-only" aria-hidden="true">
+    <symbol id="icon-arrow" viewBox="0 0 16 16">
+      <path d="M3 8h10M9.5 4.5 13 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+    <symbol id="icon-burger" viewBox="0 0 24 24">
+      <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+    </symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+    <symbol id="icon-calendar" viewBox="0 0 24 24">
+      <rect x="3" y="4" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.7" />
+      <path d="M16 2v4M8 2v4M3 10h18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+    </symbol>
+    <symbol id="icon-guests" viewBox="0 0 24 24">
+      <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+      <circle cx="9" cy="7" r="4" fill="none" stroke="currentColor" stroke-width="1.7" />
+      <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+    </symbol>
+    <symbol id="icon-caret" viewBox="0 0 16 16">
+      <path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+  </svg>
+
+  <!-- Site Header (odessa.nemohotels.com) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <div class="header__left">
+        <button type="button" class="circle-btn" id="menuOpenBtn" aria-label="Відкрити меню" aria-expanded="false" aria-controls="menuDrawer">
+          <svg width="20" height="20" aria-hidden="true"><use href="#icon-burger" /></svg>
+        </button>
+        <nav class="header__nav" aria-label="Основна навігація">
+          <a href="https://odessa.nemohotels.com/nomeri/">Номери</a>
+          <a href="https://odessa.nemohotels.com/spa-kompleks/">SPA</a>
+          <a href="https://odessa.nemohotels.com/restorani/">Ресторани</a>
+          <a href="https://odessa.nemohotels.com/akcii/" class="is-active">Акції</a>
+          <a href="https://odessa.nemohotels.com/kontakti/">Контакти</a>
+        </nav>
+      </div>
+
+      <a href="https://odessa.nemohotels.com/" class="header__logo" aria-label="NEMO Hotel Resort &amp; SPA — на головну">
+        <img src="assets/images/logo-nemo.png" alt="NEMO 5* Resort &amp; SPA With Dolphins" width="120" height="130" />
+      </a>
+
+      <div class="header__right">
+        <div class="header__lang">
+          <button type="button" class="header__lang-btn" id="langBtn" aria-expanded="false" aria-haspopup="true">
+            <span>UA</span>
+            <svg width="14" height="14" aria-hidden="true"><use href="#icon-caret" /></svg>
+          </button>
+          <div class="header__dropdown header__lang-menu" id="langMenu" role="menu">
+            <a href="#hero" role="menuitem">UA</a>
+            <a href="https://odessa.nemohotels.com/en/" role="menuitem">EN</a>
+            <a href="https://odessa.nemohotels.com/de/" role="menuitem">DE</a>
+          </div>
+        </div>
+
+        <a href="#booking" class="button button--primary button--sm header__book-btn">
+          <span class="button__dot" aria-hidden="true"></span>
+          <span>Забронювати</span>
+          <svg class="button__arrow" aria-hidden="true"><use href="#icon-arrow" /></svg>
+        </a>
+
+        <button type="button" class="circle-btn" id="contactsBtn" aria-label="Контакти готелю та ресторанів" aria-expanded="false" aria-controls="contactsMenu">
+          <svg width="18" height="18" aria-hidden="true"><use href="#icon-phone" /></svg>
+        </button>
+
+        <div class="header__dropdown" id="contactsMenu" aria-label="Швидкі контакти">
+          <div class="contacts-drop__group">
+            <span class="contacts-drop__label">Бронювання готелю й свята</span>
+            <a class="contacts-drop__link" href="tel:+380504479999">+38 050 447 99 99</a>
+            <a class="contacts-drop__link" href="tel:+380487057080">+38 048 705 70 80</a>
+          </div>
+          <div class="contacts-drop__group">
+            <span class="contacts-drop__label">Ресторан «Дельфін»</span>
+            <a class="contacts-drop__link" href="tel:+380952776539">+38 095 277 65 39</a>
+          </div>
+          <div class="contacts-drop__group">
+            <span class="contacts-drop__label">Ресторан «PIANORAMA»</span>
+            <a class="contacts-drop__link" href="tel:+380487057087">+38 048 705 70 87</a>
+          </div>
+          <div class="contacts-drop__group">
+            <span class="contacts-drop__label">Nautilus Lounge Cafe</span>
+            <a class="contacts-drop__link" href="tel:+380487057045">+38 048 705 70 45</a>
+          </div>
+          <div class="contacts-drop__group">
+            <span class="contacts-drop__label">Зимовий табір NEMO Camp</span>
+            <a class="contacts-drop__link" href="tel:+380958180081">+38 095 818 00 81</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Slide-out Navigation Drawer -->
+  <div class="menu-backdrop" id="menuBackdrop"></div>
+  <aside class="menu-drawer" id="menuDrawer" aria-hidden="true" aria-label="Меню сайту">
+    <div class="menu-drawer__head">
+      <span class="menu-drawer__title">NEMO Hotel Resort &amp; SPA</span>
+      <button type="button" class="circle-btn" id="menuCloseBtn" aria-label="Закрити меню">
+        <svg width="20" height="20" aria-hidden="true"><use href="#icon-close" /></svg>
+      </button>
+    </div>
+
+    <div class="menu-drawer__section-label">Розділи цієї сторінки</div>
+    <ul class="menu-drawer__list">
+      <li><a href="#included">У проживання включені</a></li>
+      <li><a href="#spa">Басейни та SPA</a></li>
+      <li><a href="#events">Шоу та події</a></li>
+      <li><a href="#restaurants">Ресторани на 31 грудня</a></li>
+      <li><a href="#nye-night">Новорічна ніч з дельфінами</a></li>
+      <li><a href="#menu">Меню новорічної ночі 2027</a></li>
+      <li><a href="#kids">Kids &amp; Junior Club, Санта</a></li>
+      <li><a href="#camp">Зимовий табір (4–10 січня)</a></li>
+      <li><a href="#booking">Бронювання номерів</a></li>
+    </ul>
+
+    <div class="menu-drawer__section-label">Готель NEMO Одеса</div>
+    <ul class="menu-drawer__list">
+      <li><a href="https://odessa.nemohotels.com/">Головна</a></li>
+      <li><a href="https://odessa.nemohotels.com/nomeri/">Номери та ціни</a></li>
+      <li><a href="https://odessa.nemohotels.com/spa-kompleks/">SPA-комплекс</a></li>
+      <li><a href="https://odessa.nemohotels.com/restorani/">Ресторани</a></li>
+      <li><a href="https://odessa.nemohotels.com/akcii/">Усі акції</a></li>
+      <li><a href="https://odessa.nemohotels.com/kontakti/">Контакти</a></li>
+    </ul>
+  </aside>
+
+  <!-- Isolated Main Page Container (ready for WordPress template embedding) -->
+  <main class="ny2027-page">
+
+    <!-- 1. HERO (Slide 1) -->
+    <section class="hero" id="hero">
+      <div class="hero__media">
+        <picture>
+          <source media="(max-width: 767px)" srcset="assets/images/hero-winter-mobile.webp" />
+          <img src="assets/images/hero-winter-desktop.webp" alt="NEMO Hotel Resort &amp; SPA Одеса взимку з теплими відкритими басейнами біля моря" fetchpriority="high" />
+        </picture>
+      </div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <svg class="hero__wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,48 C240,104 480,0 720,54 C960,108 1200,18 1440,62 L1440,120 L0,120 Z" fill="#9BC6E0" />
+      </svg>
+
+      <div class="container hero__content">
+        <div class="hero__badges">
+          <span class="badge badge--festive">з 25 грудня 2026 по 10 січня 2027</span>
+          <span class="badge">5* Resort &amp; SPA · Одеса</span>
+        </div>
+
+        <h1 class="heading-1">
+          Новий рік в Одесі<br />
+          <span>з дельфінами</span>
+        </h1>
+
+        <p class="hero__tagline">Теплі враження на весь рік</p>
+
+        <!-- Booking Bar matching odessa.nemohotels.com .hero-booking -->
+        <form class="hero-booking" id="heroBookingForm" action="#booking">
+          <div class="hero-booking__field">
+            <label class="hero-booking__label" for="checkInDate">
+              <svg width="14" height="14" aria-hidden="true"><use href="#icon-calendar" /></svg>
+              <span>Заїзд</span>
+            </label>
+            <input class="hero-booking__input" type="date" id="checkInDate" name="checkIn" value="2026-12-25" min="2026-12-20" max="2027-01-15" />
+          </div>
+
+          <div class="hero-booking__field">
+            <label class="hero-booking__label" for="checkOutDate">
+              <svg width="14" height="14" aria-hidden="true"><use href="#icon-calendar" /></svg>
+              <span>Виїзд</span>
+            </label>
+            <input class="hero-booking__input" type="date" id="checkOutDate" name="checkOut" value="2027-01-03" min="2026-12-21" max="2027-01-20" />
+          </div>
+
+          <div class="hero-booking__field">
+            <label class="hero-booking__label" for="guestsSelect">
+              <svg width="14" height="14" aria-hidden="true"><use href="#icon-guests" /></svg>
+              <span>Кількість гостей</span>
+            </label>
+            <select class="hero-booking__select" id="guestsSelect" name="adults">
+              <option value="1">1 дорослий</option>
+              <option value="2" selected>2 дорослих</option>
+              <option value="3">2 дорослих + 1 дитина</option>
+              <option value="4">2 дорослих + 2 дітей</option>
+            </select>
+          </div>
+
+          <button type="submit" class="button button--secondary hero-booking__submit">
+            <span class="button__dot" aria-hidden="true"></span>
+            <span>Перевірити наявність</span>
+            <svg class="button__arrow" aria-hidden="true"><use href="#icon-arrow" /></svg>
+          </button>
+        </form>
+
+        <div class="hero__meta-row">
+          <div class="hero__price-pill">
+            <span>Номери від 14 900 грн за добу</span>
+          </div>
+          <a href="#included" class="hero__scroll-link">
+            <span>Програма канікул</span>
+            <svg width="16" height="16" aria-hidden="true"><use href="#icon-arrow" /></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sticky Anchor Navigation -->
+    <nav class="ny-subnav" aria-label="Навігація по програмі свят">
+      <div class="container ny-subnav__track">
+        <a class="ny-subnav__link is-active" href="#included">У проживанні</a>
+        <a class="ny-subnav__link" href="#spa">Басейни та SPA</a>
+        <a class="ny-subnav__link" href="#events">Шоу та події</a>
+        <a class="ny-subnav__link" href="#restaurants">Ресторани</a>
+        <a class="ny-subnav__link" href="#nye-night">Новорічна ніч</a>
+        <a class="ny-subnav__link" href="#menu">Меню 2027</a>
+        <a class="ny-subnav__link" href="#kids">Для дітей</a>
+        <a class="ny-subnav__link" href="#camp">Зимовий табір</a>
+        <a class="ny-subnav__link" href="#booking">Бронювання</a>
+      </div>
+    </nav>
+
+    <!-- 2. OVERVIEW & INCLUDED (Slide 2 — Light section matching .offer-main) -->
+    <section class="section section--light" id="included">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлібні крихти">
+          <a href="https://odessa.nemohotels.com/">Головна</a>
+          <span aria-hidden="true">/</span>
+          <a href="https://odessa.nemohotels.com/akcii/">Акції</a>
+          <span aria-hidden="true">/</span>
+          <span class="breadcrumbs__current">Новий рік 2027 у NEMO</span>
+        </nav>
+
+        <div class="offer-main__inner reveal">
+          <div class="offer-main__left">
+            <div class="section-header" style="margin-bottom: 0;">
+              <span class="section-header__supheading heading-2">25 грудня 2026 — 10 січня 2027</span>
+              <h2 class="heading-3">Зимові канікули 5* <span>на березі моря</span></h2>
+            </div>
+
+            <div class="offer-main__photo">
+              <img src="assets/images/hero-winter-desktop.webp" alt="Зимові канікули 5* на березі моря у NEMO Hotel Resort &amp; SPA" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="offer-main__offer-terms">
+            <div>
+              <h3 class="offer-main__offer-terms-title" style="margin-bottom: 24px;">У проживання включені:</h3>
+              <ul class="nemo-list">
+                <li>Відкриті теплі басейни +33°C/+38°C і SPA-комплекс</li>
+                <li>Сніданки під звуки живого роялю та вечірні шоу</li>
+                <li>Kids &amp; Junior Club (для дітей 3–15 років)</li>
+                <li>Екскурсії в Океанаріум NEMO</li>
+                <li>Аквааеробіка та фітнес</li>
+              </ul>
+            </div>
+
+            <div class="offer-main__terms-actions">
+              <a href="#booking" class="button button--navy">
+                <span class="button__dot" aria-hidden="true"></span>
+                <span>Забронювати номер</span>
+                <svg class="button__arrow" aria-hidden="true"><use href="#icon-arrow" /></svg>
+              </a>
+              <a href="#restaurants" class="button button--default">
+                <span class="button__dot" aria-hidden="true"></span>
+                <span>Новорічні ресторани</span>
+                <svg class="button__arrow" aria-hidden="true"><use href="#icon-arrow" /></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. WARM POOLS & SPA (Slide 3 — Dark Navy) -->
+    <section class="section section--dark" id="spa">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__supheading heading-2">Басейни та SPA</span>
+          <h2 class="heading-3">Тепло <span>серед зими</span></h2>
+        </div>
+
+        <div class="spa-grid">
+          <div class="spa-visual reveal">
+            <img src="assets/images/spa-pool.webp" alt="Теплий вуличний басейн із морською водою +33°C та аквабар з джакузі +38°C взимку" loading="lazy" />
+            <div class="spa-visual__badges">
+              <span class="badge">+33°C морська вода</span>
+              <span class="badge">+38°C джакузі</span>
+              <span class="badge">SPA 7:00–24:00</span>
+            </div>
+          </div>
+
+          <div class="spa-features reveal">
+            <div class="spa-card">
+              <div class="spa-card__top">
+                <span class="spa-card__metric">+33°C</span>
+                <span class="spa-card__tag">Цілодобово</span>
+              </div>
+              <p>Вуличний басейн із морською водою +33°C — цілодобово</p>
+            </div>
+
+            <div class="spa-card">
+              <div class="spa-card__top">
+                <span class="spa-card__metric">+38°C</span>
+                <span class="spa-card__tag">Цілодобово</span>
+              </div>
+              <p>Відкритий аквабар з джакузі +38°C — цілодобово</p>
+            </div>
+
+            <div class="spa-card">
+              <div class="spa-card__top">
+                <span class="spa-card__metric">7:00–24:00</span>
+                <span class="spa-card__tag">SPA-комплекс</span>
+              </div>
+              <p>SPA-комплекс: критий басейн з морською водою, міні-аквапарк, японські термо-контрастні купальні, соляний грот, альпійська сінна, римська та козацька парні, фінська, арома-хромо- та інфрачервона сауни, душ вражень, купіль та масажні крісла — 7:00–24:00</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. DAILY EVENTS & SHOWS (Slide 4 — Light) -->
+    <section class="section section--light" id="events">
+      <div class="container">
+        <div class="section-header section-header--row reveal">
+          <div>
+            <span class="section-header__supheading heading-2">Програма зимових канікул</span>
+            <h2 class="heading-3">Кожен день <span>нова подія</span></h2>
+          </div>
+          <span class="badge badge--light">Включено в проживання</span>
+        </div>
+
+        <div class="events-grid">
+          <!-- Card 1: Вечірні шоу -->
+          <article class="event-card reveal">
+            <div class="event-card__media event-card__media--dual">
+              <div class="event-card__badge-wrap">
+                <span class="badge">Вхід вільний</span>
+              </div>
+              <img src="assets/images/show-cabaret.webp" alt="Вечірнє шоу в NEMO: шоу «ДНК жінки»" loading="lazy" />
+              <img src="assets/images/show-led.webp" alt="Premium Gala Show: світлове та лазерне шоу" loading="lazy" />
+            </div>
+            <div class="event-card__body">
+              <span class="event-card__note">Вхід вільний</span>
+              <h3 class="heading-4 event-card__title">Вечірні шоу</h3>
+              <ul class="nemo-list">
+                <li>Щосуботи — шоу «ДНК жінки»</li>
+                <li>ПТ, НД — Premium Gala Show: циркові номери, шоу-балет, лазерне шоу</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Card 2: Дельфінарій NEMO -->
+          <article class="event-card reveal">
+            <div class="event-card__media">
+              <img src="assets/images/show-dolphinarium.webp" alt="Святкове шоу «Різдвяна історія» в дельфінарії NEMO" loading="lazy" />
+            </div>
+            <div class="event-card__body">
+              <span class="event-card__note">Одеса · Дельфінарій</span>
+              <h3 class="heading-4 event-card__title">Дельфінарій NEMO</h3>
+              <ul class="nemo-list">
+                <li>Святкове шоу «Різдвяна історія» щодня 12:00, 15:00, 18:00</li>
+                <li>Новорічне нічне шоу 26 грудня, 2, 3, 8, 9 січня о 20:00</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Card 3: Щодня -->
+          <article class="event-card reveal">
+            <div class="event-card__media">
+              <div class="event-card__badge-wrap">
+                <span class="badge">Включено в проживання</span>
+              </div>
+              <img src="assets/images/show-piano.webp" alt="Сніданки під звуки живого роялю в готелі NEMO" loading="lazy" />
+            </div>
+            <div class="event-card__body">
+              <span class="event-card__note">Включено в проживання</span>
+              <h3 class="heading-4 event-card__title">Щодня</h3>
+              <ul class="nemo-list">
+                <li>Сніданки під рояль</li>
+                <li>Океанаріум NEMO</li>
+                <li>Кінотеатр Dolby Digital</li>
+                <li>Аквааеробіка та фітнес</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. RESTAURANTS (Slide 5 — Dark Navy) -->
+    <section class="section section--dark" id="restaurants">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__supheading heading-2">Новорічні локації · 31 грудня</span>
+          <h2 class="heading-3">Оберіть місце <span>свого свята</span></h2>
+        </div>
+
+        <div class="restaurants-grid">
+          <!-- Restaurant Dolphin -->
+          <article class="rest-card reveal">
+            <div class="rest-card__media">
+              <img src="assets/images/rest-dolphin.webp" alt="Ресторан «Дельфін» — новорічний гала-банкет" loading="lazy" />
+              <span class="badge badge--festive-solid rest-card__price">Від 12 000 грн / особа</span>
+            </div>
+            <div class="rest-card__body">
+              <h3 class="heading-4">Ресторан «Дельфін»</h3>
+              <p class="rest-card__desc">Тепла святкова атмосфера для великих компаній та сімей із дітьми: гала-банкет, ведучий і яскрава розважальна програма</p>
+              <div class="rest-card__actions">
+                <a href="tel:+380952776539" class="button button--primary button--sm">
+                  <span class="button__dot" aria-hidden="true"></span>
+                  <span>+38 095 277 65 39</span>
+                  <svg class="button__arrow" aria-hidden="true"><use href="#icon-arrow" /></svg>
+                </a>
+                <a href="#menu" class="button button--default button--sm">
+                  <span class="button__dot" aria-hidden="true"></span>
+                  <span>Меню 2027</span>
+                  <svg class="button__arrow" aria-hidden="true"><use href="#icon-arrow" /></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Restaurant PIANORAMA -->
+          <article class="rest-card reveal">
+            <div class="rest-card__media">
+              <img src="assets/images/rest-pianorama.webp" alt="Ресторан «PIANORAMA» — вишукана атмосфера для пар біля моря" loading="lazy" />
+              <span class="badge badge--festive rest-card__price">Формат A la carte</span>
+            </div>
+            <div class="rest-card__body">
+              <h3 class="heading-4">Ресторан «PIANORAMA»</h3>
+              <p class="rest-card__desc">Вишукана атмосфера для пар: святкова програма та вільний вибір страв з меню</p>
+              <div class="rest-card__actions">
+                <a href="tel:+380487057087" class="button button--primary button--sm">
+                  <span class="button__dot" aria-hidden="true"></span>
+                  <span>+38 048 705 70 87</span>
+                  <svg class="button__arrow" aria-hidden="true"><use href="#icon-arrow" /></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Nautilus Lounge Cafe -->
+          <article class="rest-card reveal">
+            <div class="rest-card__media">
+              <img src="assets/images/rest-nautilus.webp" alt="Nautilus Lounge Cafe — святкова вечеря та коктейлі" loading="lazy" />
+              <span class="badge badge--festive-solid rest-card__price">Від 8 000 грн / особа</span>
+            </div>
+            <div class="rest-card__body">
+              <h3 class="heading-4">Nautilus Lounge Cafe</h3>
+              <p class="rest-card__desc">Сучасна музика, святкова вечеря, коктейлі та розважальна програма</p>
+              <div class="rest-card__actions">
+                <a href="tel:+380487057045" class="button button--primary button--sm">
+                  <span class="button__dot" aria-hidden="true"></span>
+                  <span>+38 048 705 70 45</span>
+                  <svg class="button__arrow" aria-hidden="true"><use href="#icon-arrow" /></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="offer-note-banner reveal">
+          <p class="offer-note-banner__text">Та Новорічне нічне шоу дельфінів для усіх гостей!</p>
+          <a href="#nye-night" class="button button--secondary button--sm">
+            <span class="button__dot" aria-hidden="true"></span>
+            <span>Програма 31 грудня</span>
+            <svg class="button__arrow" aria-hidden="true"><use href="#icon-arrow" /></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. NEW YEAR'S EVE WITH DOLPHINS (Slide 6 — Full-bleed Photo Dark) -->
+    <section class="nye-night" id="nye-night">
+      <div class="nye-night__bg" aria-hidden="true">
+        <img src="assets/images/nye-dolphins-night.webp" alt="Новорічне нічне шоу дельфінів у NEMO" loading="lazy" />
+      </div>
+
+      <div class="container nye-night__inner">
+        <div class="section-header reveal">
+          <div>
+            <span class="badge badge--festive">31 грудня • Початок о 21:30</span>
+          </div>
+          <h2 class="heading-3">Новорічна ніч <span>з дельфінами</span></h2>
+        </div>
+
+        <div class="nye-pillars">
+          <div class="nye-pillar reveal">
+            <span class="nye-pillar__num">01</span>
+            <p class="nye-pillar__text"><strong>Новорічний банкет у вашому ресторані</strong> — святкові страви, тематичні фотозони та ігристе</p>
+          </div>
+          <div class="nye-pillar reveal">
+            <span class="nye-pillar__num">02</span>
+            <p class="nye-pillar__text"><strong>Розважальна програма в кожному залі</strong> — ведучі, жива музика, шоу-номери та святкові інтерактиви</p>
+          </div>
+          <div class="nye-pillar reveal">
+            <span class="nye-pillar__num">03</span>
+            <p class="nye-pillar__text"><strong>Новорічне нічне шоу дельфінів</strong> — головна магія ночі, на яку запрошуються всі гості</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. NEW YEAR'S EVE MENU 2027 (Slide 7 — Light) -->
+    <section class="section section--light" id="menu">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__supheading heading-2">Ресторан «Дельфін» • Розраховано на двох</span>
+          <h2 class="heading-3">Меню новорічної <span>ночі 2027</span></h2>
+        </div>
+
+        <div class="menu-layout">
+          <div class="menu-photo-wrap reveal">
+            <div class="menu-photo">
+              <img src="assets/images/nye-banquet-menu.webp" alt="Святковий стіл ресторану «Дельфін» — Меню новорічної ночі 2027" loading="lazy" />
+            </div>
+
+            <div class="menu-cta-box">
+              <span class="heading-5">Бронювання столиків у ресторані «Дельфін»</span>
+              <p>Від 12 000 грн / особа • Розраховано на двох гостей</p>
+              <a href="tel:+380952776539" class="button button--navy">
+                <span class="button__dot" aria-hidden="true"></span>
+                <span>+38 095 277 65 39</span>
+                <svg class="button__arrow" aria-hidden="true"><use href="#icon-arrow" /></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="menu-groups reveal">
+            <div class="menu-group">
+              <h3 class="menu-group__title">Холодні закуски та салати</h3>
+              <ul class="nemo-list">
+                <li>Ікра червона з французьким багетом та вершковим маслом</li>
+                <li>Млинці зі слабосоленим лососем</li>
+                <li>Плато морепродуктів (600 г): запечені устриці, креветки, мідії</li>
+                <li>Плато антипасті, італійських сирів і делікатесів</li>
+                <li>Суші-сет «Катаджи» (640 г): роли Катана та Фіджі</li>
+                <li>Олів’є з яловичиною</li>
+                <li>Салат Цезар із креветками та червоною ікрою</li>
+              </ul>
+            </div>
+
+            <div class="menu-group menu-group--highlight">
+              <h3 class="menu-group__title">Гарячі страви (2 на вибір)</h3>
+              <ul class="nemo-list">
+                <li>Медальйон із яловичини з вершковим соусом, або</li>
+                <li>Стейк сьомги з маринованими овочами та соусом песто, або</li>
+                <li>Качина ніжка, запечена з грушею та сиром Dorblu</li>
+              </ul>
+            </div>
+
+            <div class="menu-group">
+              <h3 class="menu-group__title">Десерти і напої</h3>
+              <ul class="nemo-list">
+                <li>Сет авторських трюфелів</li>
+                <li>Ігристе Nemo Private Label Brut — 2 пляшки</li>
+                <li>Класичний лимонад (1 л) та негазована вода</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. KIDS CLUB & SANTA SPECIAL PROGRAM (Slide 8 — Dark Navy) -->
+    <section class="section section--dark" id="kids">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__supheading heading-2">Включено у проживання • Щодня 9:00–21:00</span>
+          <h2 class="heading-3">Щасливі діти — <span>вільні батьки</span></h2>
+        </div>
+
+        <div class="kids-grid">
+          <div class="kids-photo reveal">
+            <img src="assets/images/kids-club.webp" alt="Діти в новорічній атмосфері у NEMO Hotel Resort &amp; SPA" loading="lazy" />
+          </div>
+
+          <div class="kids-blocks reveal">
+            <article class="kids-club-card">
+              <h3>Kids Club (3–9 років)</h3>
+              <p>Щоденна анімація, арт-майстерні, аквагрим, циркова студія, хореографія, кінотеатр із попкорном. У вихідні — прогулянки в Океанаріум та кулінарні МК «Юний майстер-шеф».</p>
+            </article>
+
+            <article class="kids-club-card">
+              <h3>Junior Club (10–15 років)</h3>
+              <p>PS5, аерохокей, настільний футбол та Kids Box Studio.</p>
+            </article>
+
+            <article class="santa-special">
+              <div class="santa-special__head">
+                <span class="badge badge--festive">Спецпрограма • 25 та 29 грудня 10:00–18:00</span>
+                <span class="badge badge--festive-solid">Окреме бронювання</span>
+              </div>
+              <h3 class="heading-4">Санта Клаус і Місіс Санта</h3>
+              <p>Цілий день зимової казки для дітей: купання й шоу з дельфінами, обід, ігри та зустріч із Сантою</p>
+              <a href="tel:+380504479999" class="button button--primary button--sm">
+                <span class="button__dot" aria-hidden="true"></span>
+                <span>Записати дитину · +38 050 447 99 99</span>
+                <svg class="button__arrow" aria-hidden="true"><use href="#icon-arrow" /></svg>
+              </a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. WINTER CAMP (Slide 9 — Light) -->
+    <section class="section section--light" id="camp">
+      <div class="container">
+        <div class="section-header section-header--row reveal">
+          <div>
+            <span class="section-header__supheading heading-2">4–10 січня • Для дітей 6–15 років</span>
+            <h2 class="heading-3">Зимовий <span>табір</span></h2>
+            <p class="section-header__sub heading-5" style="margin-top: 8px; color: var(--color-brand-blue-700);">з проживанням у готелі 5* або денний</p>
+          </div>
+          <div class="camp-logos">
+            <div class="camp-logo-pill">
+              <img src="assets/images/logo-camp.png" alt="NEMO Camp" loading="lazy" />
+            </div>
+            <div class="camp-logo-pill">
+              <img src="assets/images/logo-cinema.png" alt="Школа кіно Не по-дитячому" loading="lazy" />
+            </div>
+          </div>
+        </div>
+
+        <div class="camp-grid">
+          <div class="camp-photo reveal">
+            <img src="assets/images/camp-main.webp" alt="Діти з Сантою та дельфіном у Зимовому таборі NEMO Camp" loading="lazy" />
+          </div>
+
+          <div class="offer-main__offer-terms reveal">
+            <div>
+              <h3 class="offer-main__offer-terms-title" style="margin-bottom: 22px;">Програма табору</h3>
+              <ul class="nemo-list">
+                <li>Програма «Юний тренер дельфінів», купання з дельфінами, фото та відео з ними</li>
+                <li>Басейн із теплою морською водою +33°C</li>
+                <li>Новорічне шоу в дельфінарії, Океанаріум та екскурсія в Біопарк</li>
+                <li>Святкові квести, майстер-класи, дискотеки та збалансоване харчування</li>
+                <li>Безпека 24/7: досвідчені вожаті, лікар, рятувальники та власне укриття</li>
+              </ul>
+            </div>
+
+            <div style="border-top: 1px solid rgba(12, 59, 94, 0.14); padding-top: 20px;">
+              <p class="heading-5" style="margin-bottom: 12px;">Деталі та бронювання:</p>
+              <div class="camp-phones">
+                <a href="tel:+380958180081" class="button button--navy button--sm">
+                  <span class="button__dot" aria-hidden="true"></span>
+                  <span>+38 095 818 00 81</span>
+                  <svg class="button__arrow" aria-hidden="true"><use href="#icon-arrow" /></svg>
+                </a>
+                <a href="tel:+380676127777" class="button button--default button--sm">
+                  <span class="button__dot" aria-hidden="true"></span>
+                  <span>+38 067 612 77 77</span>
+                  <svg class="button__arrow" aria-hidden="true"><use href="#icon-arrow" /></svg>
+                </a>
+                <a href="tel:+380487057086" class="button button--default button--sm">
+                  <span class="button__dot" aria-hidden="true"></span>
+                  <span>+38 048 705 70 86</span>
+                  <svg class="button__arrow" aria-hidden="true"><use href="#icon-arrow" /></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. FINAL CTA + EMBEDDED BOOKING (Slide 10 — Dark Navy) -->
+    <section class="section section--dark" id="booking">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__supheading heading-2">Зима 2026–2027 у NEMO Hotel Resort &amp; SPA</span>
+          <h2 class="heading-3">Зустріньте Новий рік <span>у NEMO 5*</span></h2>
+        </div>
+
+        <div class="final-offer">
+          <div class="final-offer__photo reveal">
+            <img src="assets/images/final-entrance.webp" alt="Святковий вхід до готелю NEMO Hotel Resort &amp; SPA 5*" loading="lazy" />
+            <div class="final-offer__price-box">
+              <span class="final-offer__price-label">Спеціальна пропозиція</span>
+              <span class="final-offer__price-val">Номери від 14 900 грн за добу</span>
+            </div>
+          </div>
+
+          <div class="final-offer__panel reveal">
+            <div>
+              <h3 class="heading-4" style="margin-bottom: 20px;">У вартість включено:</h3>
+              <ul class="nemo-list">
+                <li>басейни +33°C / +38°C цілодобово</li>
+                <li>SPA-комплекс з 10 банями</li>
+                <li>Океанаріум</li>
+                <li>Kids &amp; Junior Club</li>
+                <li>сніданки під звуки живого роялю</li>
+              </ul>
+            </div>
+
+            <div>
+              <p class="final-offer__disclaimer" style="margin-bottom: 18px;">Кількість номерів за поточною вартістю обмежена, ціни можуть змінюватись залежно від попиту</p>
+              <p class="heading-5" style="margin-bottom: 12px; color: var(--color-brand-blue-50);">Деталі та бронювання готелю й свята:</p>
+              <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+                <a href="tel:+380504479999" class="button button--gold button--sm">
+                  <span class="button__dot" aria-hidden="true"></span>
+                  <span>+38 050 447 99 99</span>
+                  <svg class="button__arrow" aria-hidden="true"><use href="#icon-arrow" /></svg>
+                </a>
+                <a href="tel:+380487057080" class="button button--primary button--sm">
+                  <span class="button__dot" aria-hidden="true"></span>
+                  <span>+38 048 705 70 80</span>
+                  <svg class="button__arrow" aria-hidden="true"><use href="#icon-arrow" /></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Booking Interactive Summary & WordPress TravelLine Slot (data-be-booking-open="true") -->
+        <div class="booking-embed reveal" id="bookingWidgetBox">
+          <div class="booking-embed__head">
+            <div>
+              <span class="heading-2" style="color: var(--color-brand-blue-200);">Онлайн-бронювання</span>
+              <h3 class="heading-4" style="margin-top: 4px;">Перевірте наявність номерів на ваші дати</h3>
+            </div>
+            <span class="badge badge--light">Номери від 14 900 грн за добу</span>
+          </div>
+
+          <div class="booking-presets" role="group" aria-label="Популярні святкові періоди">
+            <span class="booking-presets__label">Святкові періоди:</span>
+            <button type="button" class="booking-preset-btn is-active" data-checkin="2026-12-25" data-checkout="2027-01-03">25.12 – 03.01 (Різдво + Новий рік)</button>
+            <button type="button" class="booking-preset-btn" data-checkin="2026-12-30" data-checkout="2027-01-02">30.12 – 02.01 (Новорічний вікенд)</button>
+            <button type="button" class="booking-preset-btn" data-checkin="2027-01-04" data-checkout="2027-01-10">04.01 – 10.01 (Зимові канікули)</button>
+          </div>
+
+          <div class="booking-summary">
+            <div class="booking-summary__item">
+              <span class="booking-summary__label">Дата заїзду</span>
+              <span class="booking-summary__val" id="summaryCheckIn">25.12.2026</span>
+            </div>
+            <div class="booking-summary__item">
+              <span class="booking-summary__label">Дата виїзду</span>
+              <span class="booking-summary__val" id="summaryCheckOut">03.01.2027</span>
+            </div>
+            <div class="booking-summary__item">
+              <span class="booking-summary__label">Гості</span>
+              <span class="booking-summary__val" id="summaryGuests">2 дорослих</span>
+            </div>
+            <div class="booking-summary__item">
+              <span class="booking-summary__label">Тариф</span>
+              <span class="booking-summary__val">Від 14 900 грн / добу</span>
+            </div>
+          </div>
+
+          <div class="booking-embed__actions">
+            <div class="booking-embed__phones">
+              <a id="bookingExternalLink" href="https://odessa.nemohotels.com/#booking" target="_blank" rel="noopener noreferrer" data-be-booking-open="true" class="button button--navy">
+                <span class="button__dot" aria-hidden="true"></span>
+                <span>Забронювати онлайн на сайті готелю</span>
+                <svg class="button__arrow" aria-hidden="true"><use href="#icon-arrow" /></svg>
+              </a>
+              <a href="tel:+380504479999" class="button button--default button--sm">
+                <span class="button__dot" aria-hidden="true"></span>
+                <span>+38 050 447 99 99</span>
+                <svg class="button__arrow" aria-hidden="true"><use href="#icon-arrow" /></svg>
+              </a>
+              <a href="tel:+380487057080" class="button button--default button--sm">
+                <span class="button__dot" aria-hidden="true"></span>
+                <span>+38 048 705 70 80</span>
+                <svg class="button__arrow" aria-hidden="true"><use href="#icon-arrow" /></svg>
+              </a>
+            </div>
+            <span style="font-size: 13px; color: var(--color-gray-500);">Під час публікації на домені odessa.nemohotels.com модуль TravelLine відкривається миттєво.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer (odessa.nemohotels.com) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__brand-watermark" aria-hidden="true">NEMO HOTEL</div>
+
+      <div class="footer__main">
+        <div>
+          <img src="assets/images/logo-nemo.png" alt="NEMO Hotel Resort &amp; SPA" width="120" height="130" loading="lazy" />
+          <p class="footer__tagline">Відпочинок, який ви ніколи не забудете</p>
+        </div>
+
+        <div>
+          <div class="footer__col-title">Контакти</div>
+          <ul class="footer__links">
+            <li><a href="tel:+380504479999">+38 (050) 447 99 99</a></li>
+            <li><a href="tel:+380487057080">+38 (048) 705 70 80</a></li>
+            <li><a href="mailto:reservations@nemo.ua">reservations@nemo.ua</a></li>
+            <li>Одеса, пляж Ланжерон, 25</li>
+          </ul>
+          <div class="footer__col-cta">
+            <a href="#booking" class="button button--primary button--sm">
+              <span class="button__dot" aria-hidden="true"></span>
+              <span>Забронювати</span>
+              <svg class="button__arrow" aria-hidden="true"><use href="#icon-arrow" /></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer__col-title">Готель</div>
+          <ul class="footer__links">
+            <li><a href="https://odessa.nemohotels.com/pro-gotel/">Про готель</a></li>
+            <li><a href="https://odessa.nemohotels.com/nomeri/">Номери та ціни</a></li>
+            <li><a href="https://odessa.nemohotels.com/akcii/">Акції</a></li>
+            <li><a href="https://odessa.nemohotels.com/podiyi/">Події</a></li>
+            <li><a href="https://odessa.nemohotels.com/dlya-vashih-ditok/">Для Ваших діток</a></li>
+            <li><a href="https://odessa.nemohotels.com/restorani/">Ресторани</a></li>
+            <li><a href="https://odessa.nemohotels.com/fitnes-klub/">Фітнес-клуб</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer__col-title">Послуги</div>
+          <ul class="footer__links">
+            <li><a href="https://odessa.nemohotels.com/spa-kompleks/">SPA-комплекс</a></li>
+            <li><a href="https://odessa.nemohotels.com/poslugi/bomboshovishhe/">Бомбосховище</a></li>
+            <li><a href="https://odessa.nemohotels.com/poslugi/konserzh-servis/">Консьєрж-сервіс</a></li>
+            <li><a href="https://odessa.nemohotels.com/poslugi/transfer/">Трансфер</a></li>
+            <li><a href="https://odessa.nemohotels.com/poslugi/infinity-pool/">Infinity Pool</a></li>
+          </ul>
+          <div class="footer__col-cta">
+            <a href="https://odessa.nemohotels.com/kontakti/" class="button button--primary button--sm">
+              <span class="button__dot" aria-hidden="true"></span>
+              <span>Дивитись всі контакти</span>
+              <svg class="button__arrow" aria-hidden="true"><use href="#icon-arrow" /></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <div class="footer__legal-links">
+          <a href="https://odessa.nemohotels.com/politika-cookie/">Політика cookie</a>
+          <a href="https://odessa.nemohotels.com/pravila-prozhivannya/">Правила проживання</a>
+          <a href="https://odessa.nemohotels.com/publichna-oferta/">Публічна оферта</a>
+          <a href="https://odessa.nemohotels.com/politika-konfidencijnosti/">Політика конфіденційності</a>
+        </div>
+        <span>Copyright &copy; 2026 NEMO Hotel Resort &amp; SPA</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/ny-2027.js" defer></script>
+</body>
+</html>
